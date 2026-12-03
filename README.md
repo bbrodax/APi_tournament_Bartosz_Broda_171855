@@ -1,6 +1,6 @@
 # TournamentApi
 
-Proste API do organizowania turniejów pucharowych. Projekt wykorzystuje ASP.NET Core 8, GraphQL i HotChocolate.
+API do organizowania turniejów pucharowych
 
 ## Funkcje
 - Rejestracja i logowanie użytkowników.
@@ -28,4 +28,3 @@ Logowanie: `POST /login`
 
 Do pola `myMatches` wymagany jest token JWT. W GraphQL ustaw nagłówek `Authorization: Bearer TWÓJ_TOKEN`.
 
-Uwaga: w tej wersji liczba uczestników musi wynosić 2, 4, 8, 16 itd., czyli być potęgą liczby 2. Baza SQLite tworzy się automatycznie przy pierwszym uruchomieniu.
